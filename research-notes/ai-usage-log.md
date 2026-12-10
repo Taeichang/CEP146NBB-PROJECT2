@@ -57,6 +57,15 @@ Add new entries to the bottom of your section only — this helps prevent merge 
 - **How I verified it:** Codex checked all 35 citations against `SOURCES.md`. It confirmed the consultation summary was online by February 2 using the [House committee transcript](https://www.ourcommons.ca/documentviewer/en/45-1/SRSR/meeting-22/evidence) and checked the 68% data centre opposition figure against the [original Angus Reid Institute survey](https://angusreid.org/ai-regulation-canada/).
 - **Notes:** Good example for reflection B2. Codex found that [Budget 2026](https://budget.canada.ca/2026/report-rapport/chap5-en.html) describes $2.7 billion in initial cash-basis investment, while [The Globe and Mail’s launch coverage](https://cfa.ca/ottawas-ai-strategy-includes-more-than-2-3-billion-for-training-adoption-and-startups/) reported more than $2.3 billion in new spending. The revised notes label and attribute each figure.
 
+#### Entry #5 — Adrian, December 10, 2026
+
+- **AI tool:** OpenAI Codex, using Git and the GitHub CLI.
+- **What I asked:** “Create and work in a separate repository. Start working on task 4 from PROJECT-STATUS.md. Create a separate file for the script and make sure the information is accurate and taken from the research file. Ensure the script is roughly 2:30-3:00 minutes long assuming a medium pace voiceover. Create another script for a fast paced voiceover with a bit more details. Assign me to the task and update the progress as you move. Do not touch ai-usage-log.md. Commit and push often, at the end create a PR review. Start immediately.”
+- **What the AI answered:** Codex worked in a separate clone of my fork and drafted two scripts from the verified research notes. It estimated the medium script at **2:41** at 145 words per minute and the more detailed fast script at **2:44** at 175 words per minute. It assigned me [Issue #17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17), updated `PROJECT-STATUS.md`, posted the shared closing question in [Discussion #18](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/18), and opened [draft PR #19](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/19) for Summer’s review.
+- **Accuracy:** ✅ Codex checked the script claims against the research notes. The runtimes are estimates based on word count and speaking pace.
+- **How I verified it:** Codex matched the scripts’ citations to `research-notes.md` and `SOURCES.md`. It checked that the adoption and jobs figures were described as government targets and that both scripts ended with the exact question posted in Discussions.
+- **Notes:** The medium script has 370 spoken words and the fast script has 455. Both estimates include eight seconds to display the closing question. After my follow-up on Issue #17, Codex reassigned it to Summer and updated both scripts so she reads the full voiceover.
+
 ---
 
 ## Summer's Entries

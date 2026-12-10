@@ -49,3 +49,17 @@ Paste the exact prompt here.
 ```text
 Based on what we have, create a file with a list of what we have done so far and what we have left to do. Do not make assumptions, use existing data and links provided, keep the work consistent. The file must be a neatly formatted easy to understand and modify markdown file. It must have checklists assigned member name(s) to each task. Do not assign anyone to any task, the members are going to do it themselves, only assign to what has been done so far. The file must initially be in a separate branch in the root directory, after you are done, create a pull request for manual human approval. Here is the rubric reference, review and analyze: https://github.com/seneca-cep146/cep146/blob/main/project/project-ai-2026.md 
 ```
+
+#### Prompt #2 — Update Task 1 and Task 3 status, Dec 10th, 2026
+
+| Field | Value |
+|---|---|
+| **Agent name** | Claude |
+| **Model name** | Claude Opus 5.5 |
+| **Thinking effort** | low |
+
+**Prompt:**
+
+```text
+Pull and review the latest updates from the repository. Create and work in a separate branch. Check and assign me and CosmoKotik for task 1 and 3. Assign the appropriate member to the tasks, both members have worked on them. Commit, push, and create a PR for review. You may start now.
+```

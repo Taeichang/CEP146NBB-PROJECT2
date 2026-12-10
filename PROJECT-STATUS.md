@@ -33,7 +33,7 @@ A single checklist of what our team has finished and what is still left to do, o
 | B. GitHub Usage & Collaboration | 🟡 Issues, branches, PRs, and Discussions in use — README and peer response pending |
 | C. AI Evaluation Setup | 🔴 Not started (`ai-model-1.md` and `ai-model-2.md` are empty) |
 | D. AI Grading Reflection (A1–A5) | 🔴 Not started (template only) |
-| E. AI Research Reflection (B1–B4) | 🔴 Not started (template only) — Adrian's AI usage log has 3 entries to use as examples |
+| E. AI Research Reflection (B1–B4) | 🔴 Not started (template only) — the AI usage log has 5 entries (Adrian 4, Summer 1) to use as examples |
 
 ---
 
@@ -75,10 +75,10 @@ A single checklist of what our team has finished and what is still left to do, o
 
 ### 1. Open Items From Completed Work
 
-- [ ] **Review open PR [#12](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/12)** ("Add research AI usage log entry for December 4, 2026") and decide whether to merge or close it.
-  It comes from the `setup/5-ai-usage-log` branch, which was already merged in PR #6. `main` already has an "Entry #1 — Adrian, December 4, 2026" from PR #11, so this PR may conflict or duplicate it.
-  👤 Unassigned · Label: `research`
-- [ ] **Tick the task checkboxes in Issue [#7](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/7)** — the Issue is closed, but its task list still shows every item unchecked.
+- [x] **Review open PR [#12](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/12)** ("Add research AI usage log entry for December 4, 2026") and decide whether to merge or close it.
+  Summer flagged the merge conflict and asked how to handle it in a PR comment (Dec 7, 2026). Adrian merged `main` into `setup/5-ai-usage-log` to resolve the conflict and merged the PR (Dec 8, 2026).
+  👤 Summer (@Taeichang), Adrian (@CosmoKotik) · Label: `research`
+- [ ] **Tick the task checkboxes in Issue [#7](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/7)** — the Issue is closed, but its task list still shows every item unchecked (checked December 10, 2026).
   👤 Unassigned · Label: `research`
 
 ### 2. Research Review — label: `research`
@@ -100,9 +100,14 @@ Completed December 10, 2026 — Issue [#15](https://github.com/Taeichang/CEP146N
 
 These records are the examples we will use in `reflection.md` (B2 and B3).
 
-- [ ] **Add entries to Summer's section of `research-notes/ai-usage-log.md`** (currently empty) 👤 Unassigned
-- [ ] **Add prompts to `research-notes/prompt-log.md`** — both "Adrian's Prompts" and "Summer's Prompts" are currently empty. 👤 Unassigned
-- [ ] **Keep logging every AI interaction** through the script, slides, video, and evaluation. 👤 Unassigned
+- [x] **Add entries to Summer's section of `research-notes/ai-usage-log.md`** — Entry #1 (Dec 7, 2026), PR [#14](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/14)
+  👤 Summer (@Taeichang)
+- [ ] **Add prompts to `research-notes/prompt-log.md`**
+  - [x] Summer's Prompts — Prompt #1 (Dec 7, 2026), PR [#14](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/14) 👤 Summer (@Taeichang)
+  - [ ] Adrian's Prompts — section is still empty. The prompts used so far appear only in Adrian's AI usage log entries (Entry #4 quotes the Task 2 prompt in full). 👤 Adrian (@CosmoKotik)
+- [ ] **Keep logging every AI interaction** through the script, slides, video, and evaluation — *ongoing until the AI evaluation is finished.*
+  So far: Adrian's Entries #1–#4 (latest Dec 10, 2026) and Summer's Entry #1 (Dec 7, 2026).
+  👤 Summer (@Taeichang), Adrian (@CosmoKotik)
 
 ### 4. Script and Discussion Question — label: `script`
 

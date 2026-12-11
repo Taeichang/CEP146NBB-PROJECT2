@@ -63,3 +63,16 @@ Based on what we have, create a file with a list of what we have done so far and
 ```text
 Pull and review the latest updates from the repository. Create and work in a separate branch. Check and assign me and CosmoKotik for task 1 and 3. Assign the appropriate member to the tasks, both members have worked on them. Commit, push, and create a PR for review. You may start now.
 ```
+#### Prompt #3 — Create PowerPoint presentation, Dec 10th, 2026
+
+| Field | Value |
+|---|---|
+| **Agent name** | Claude |
+| **Model name** | Claude Opus 5.5 |
+| **Thinking effort** | medium|
+
+**Prompt:**
+
+```text
+Pull and review the latest updates. Work in a separate branch in the same repository. Create a powerpoint presentation that is going to match the script. Keep it simple and minimalistic. Make sure to add the course code "CEP146" on every slide and the member names with a student ID placeholder on the first and last slides. Last slide must be a reference slide with all the urls and references used in the presentation. You may use images taken from the internet or generate them yourself. Make sure the visuals are accurate to the script. Any visuals you find online, save the reference url and a copy in the presentation-material folder. Make sure the images taken from online are copyright free. You may create charts or tables as part of the visuals. You may start now.
+```

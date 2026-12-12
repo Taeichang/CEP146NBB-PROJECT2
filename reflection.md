@@ -45,22 +45,22 @@
 
 ### B1. How We Used AI During Research
 
-- **AI tools used:**
-- **Tasks we used AI for:**
+- **AI tools used:** Claude (Opus 5.5) and OpenAI Codex GPT-6.2-sol
+- **Tasks we used AI for:** Research plan, research notes and sources, fact-checking, video scripts, project status file, and slides
 
 ### B2. What Worked Well
 
-- **Most useful thing an AI did for us:**
-- **Specific example (what we asked / what it gave us):**
+- **Most useful thing an AI did for us:** The AI checked facts across sources and told us when they disagreed.
+- **Specific example (what we asked / what it gave us):** Codex found that the government said $2.7 billion while a news article said $2.3 billion. We now say which source gave each number.
 
 ### B3. What Did Not Work Well
 
-- **Times the AI gave incorrect, outdated, or unhelpful information:**
-- **What we had to double-check, correct, or do ourselves:**
-- **Specific example:**
+- **Times the AI gave incorrect, outdated, or unhelpful information:** The AI wrongly told us the strategy had three pillars instead of six, because it read only one source. It also added facts that didn't have sources.
+- **What we had to double-check, correct, or do ourselves:** We checked facts against official sources. We pushed code and opened PRs when the AI couldn't. We made sure the AI didn't overwrite a teammate's newer work (except for the evaluation).
+- **Specific example:** The "three pillars" mistake. Our original "six pillars" was correct.
 
 ### B4. Overall Reflection
 
-- **How AI changed the way our group worked:**
-- **Would we use AI the same way next time? What would we change?**
-- **Most important thing we learned about AI as a tool:**
+- **How AI changed the way our group worked:** AI wrote most of the first drafts, and we checked and approved them. It saved time, but we had to verify everything.
+- **Would we use AI the same way next time? What would we change?** We'd ask for two sources for every fact and save every prompt we use.
+- **Most important thing we learned about AI as a tool:** AI is a helpful tool, but it can be wrong, so we always need to check its work.

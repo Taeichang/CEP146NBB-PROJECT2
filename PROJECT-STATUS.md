@@ -4,7 +4,7 @@ A single checklist of what our team has finished and what is still left to do, o
 [project requirements and rubric](https://github.com/seneca-cep146/cep146/blob/main/project/project-ai-2026.md).
 
 **Topic:** Canada's National AI Strategy, "AI for All" (launched June 4, 2026) — see [`research-notes/research-notes.md`](research-notes/research-notes.md)
-**Last updated:** December 10, 2026
+**Last updated:** December 11, 2026 (status of `main` at commit `d6bcd0f`, "Completed Part B")
 
 ---
 
@@ -29,11 +29,23 @@ A single checklist of what our team has finished and what is still left to do, o
 
 | Rubric category (2% each) | Status |
 |---|---|
-| A. Content & Presentation | 🟡 Research reviewed and scripts drafted — slides and video pending |
-| B. GitHub Usage & Collaboration | 🟡 Issues, branches, PRs, and Discussions in use — README and peer response pending |
-| C. AI Evaluation Setup | 🔴 Not started (`ai-model-1.md` and `ai-model-2.md` are empty) |
-| D. AI Grading Reflection (A1–A5) | 🔴 Not started (template only) |
-| E. AI Research Reflection (B1–B4) | 🔴 Not started (template only) — the AI usage log has 5 entries (Adrian 4, Summer 1) to use as examples |
+| A. Content & Presentation | 🟢 Done — research, scripts, slides, and a public 3:00 video are finished. Only Summer narrates; the single-presenter approval from Professor Wong is reported in Discussion [#4](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/4) but not yet shown in writing |
+| B. GitHub Usage & Collaboration | 🟡 Mostly done — README complete and Issues, branches, PRs, and Discussions used. Open: peer response to another group, formal PR reviews, Issues for the late tasks, and Issue #7 checkboxes |
+| C. AI Evaluation Setup | 🟢 Done — two different models, with full prompts and full responses in [`ai-model-1.md`](ai-evaluation/ai-model-1.md) (Claude Opus 5.5) and [`ai-model-2.md`](ai-evaluation/ai-model-2.md) (GPT-6 via Codex) |
+| D. AI Grading Reflection (A1–A5) | 🟢 Written — all five sections filled in on `main` (commit `2678531`) |
+| E. AI Research Reflection (B1–B4) | 🟢 Written — all four sections filled in on `main` (commit `d6bcd0f`) |
+
+### AI Grades Received
+
+| Category (25 pts each) | Model 1 — Claude Opus 5.5 | Model 2 — GPT-6 (Codex) |
+|---|---|---|
+| Content & Presentation | 20 | 21 |
+| GitHub Collaboration | 20 | 22 |
+| AI Evaluation Setup | 11 | 24 |
+| Reflection Quality | 3 | 0 |
+| **Total** | **54 / 100** | **67 / 100** |
+
+Both models graded the project **before** the reflection was written, and Claude graded before the second evaluation existed. The reflection explains this gap in A3.
 
 ---
 
@@ -64,124 +76,145 @@ A single checklist of what our team has finished and what is still left to do, o
   👤 Adrian (@CosmoKotik) — approved by Adrian and Summer (@Taeichang)
 - [x] **Research notes: background, timeline, key facts, people, social impact, viewpoints, future outlook** — Issue [#7](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/7), PR [#11](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/11)
   👤 Adrian (@CosmoKotik) — merged by Summer (@Taeichang)
-- [x] **`SOURCES.md` with 22 numbered sources (APA 7)** — PR [#11](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/11)
+- [x] **`SOURCES.md` with numbered sources (APA 7)** — 22 sources in PR [#11](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/11), now 35 after the research review
   👤 Adrian (@CosmoKotik)
 - [x] **AI usage log entries #1–#3** (Adrian's section of `ai-usage-log.md`) — PR [#11](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/11)
   👤 Adrian (@CosmoKotik)
+
+### Research Review — label: `research`
+
+Completed December 10, 2026 — Issue [#15](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/15), PR [#16](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/16)
+
+- [x] **Review, expand, and proofread `research-notes/research-notes.md`**
+  👤 Adrian (@CosmoKotik)
+- [x] **Resolve the original questions and document the findings in Section 9 of `research-notes.md`** (spending figure, six pillars vs. three principles, 11,300 participants, consultation dates, Angus Reid 68% figure, *The Walrus* commentary)
+  👤 Adrian (@CosmoKotik)
+- [x] **Add new sources to `SOURCES.md` as they are used**
+  👤 Adrian (@CosmoKotik)
+- [x] **Review open PR [#12](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/12)** — Summer flagged the merge conflict (Dec 7); Adrian merged `main` into the branch and merged the PR (Dec 8)
+  👤 Summer (@Taeichang), Adrian (@CosmoKotik)
+
+### Script and Discussion Question — label: `script`
+
+Completed December 10, 2026 — Issue [#17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17), PR [#19](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/19)
+
+- [x] **Write medium- and fast-paced video scripts** — [medium](presentation-materials/voiceover-script-medium.md) and [fast](presentation-materials/voiceover-script-fast.md)
+  👤 Adrian (@CosmoKotik) drafted; Summer (@Taeichang) owns and reads the voiceover
+- [x] **Check that both scripts fit 2:30–3:00** — about 2:41 at 145 wpm and 2:44 at 175 wpm, including an eight-second hold on the closing question
+  👤 Adrian (@CosmoKotik)
+- [x] **Write one discussion question** about AI in hiring, and **post it for feedback** — Discussion [#18](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/18)
+  👤 Adrian (@CosmoKotik) — Summer confirmed it works and used it on the final slide, in the video, and in the README
+
+### Slides and Visuals — label: `slides`
+
+Completed December 10, 2026 — PR [#22](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/22) (merged by Adrian)
+
+- [x] **Create the slides** — [`ai-for-all-slides.pptx`](presentation-materials/ai-for-all-slides.pptx) and [`ai-for-all-slides.pdf`](presentation-materials/ai-for-all-slides.pdf) (10 pages), with icons in `presentation-materials/images/`
+  👤 Summer (@Taeichang)
+- [x] **Credit every image and icon** — [`image-credits.md`](presentation-materials/image-credits.md)
+  👤 Summer (@Taeichang)
+- [x] **End the slides with the discussion question** (slide 9, held on screen at the end of the video)
+  👤 Summer (@Taeichang)
+
+### Video — label: `video`
+
+Completed December 10, 2026
+
+- [x] **Record the video with a real voice (no AI-generated voices)** — narrated by Summer from the fast script
+  👤 Summer (@Taeichang)
+- [x] **Edit to 2:30–3:00** — final length 3:00
+  👤 Summer (@Taeichang)
+- [x] **End the video with the discussion question**
+  👤 Summer (@Taeichang)
+- [x] **Upload to YouTube as PUBLIC** — <https://youtu.be/ucVgg44kkjs> (both AI evaluators opened it signed out)
+  👤 Summer (@Taeichang)
+
+### README — label: `docs`
+
+Completed December 10, 2026 — PR [#23](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/23) (approved and merged by Adrian)
+
+- [x] Team member names, student numbers, and GitHub usernames
+- [x] Topic summary and six key findings with source numbers
+- [x] Public YouTube link, slides, and script
+- [x] Discussion question
+- [x] Links to both AI evaluation files and `reflection.md`
+- [x] Sources (`SOURCES.md`) and image credits
+- [x] Repository structure table
+
+👤 Summer (@Taeichang)
+
+### AI Evaluation — label: `ai-evaluation`
+
+Completed December 11, 2026
+
+- [x] **Write our own grading prompt** with the repository link, the video link, and the full rubric (the same prompt was used for both models)
+  👤 Summer (@Taeichang), Adrian (@CosmoKotik)
+- [x] **Model 1 — Claude Opus 5.5:** full prompt and full response in [`ai-evaluation/ai-model-1.md`](ai-evaluation/ai-model-1.md) — PR [#24](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/24), reviewed `main` at `f179474`, score 54/100
+  👤 Summer (@Taeichang) opened the PR; merged by Adrian (@CosmoKotik)
+- [x] **Model 2 — GPT-6 via Codex:** full prompt and full response in [`ai-evaluation/ai-model-2.md`](ai-evaluation/ai-model-2.md) — PR [#25](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/25) (merged by Summer), moved from the Model 1 file to Model 2 in PR [#27](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/27) (merged by Adrian); reviewed `main` at `c764cd1`, score 67/100. PR [#26](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/26) (a revert) was closed without merging.
+  👤 Adrian (@CosmoKotik) opened the PRs
+
+### Reflection (`reflection.md`) — label: `reflection`
+
+Completed December 11, 2026 — committed directly to `main` (commits `2678531` and `d6bcd0f`)
+
+- [x] **Part A — AI Grading Reflection:** A1 Model 1 summary, A2 Model 2 summary, A3 comparison, A4 whether we agree with the grade, A5 what we would do differently
+  👤 Adrian (@CosmoKotik)
+- [x] **Part B — AI Research Reflection:** B1 how we used AI, B2 what worked (the $2.7B vs. $2.3B source check), B3 what didn't (the "three pillars" mistake), B4 overall reflection
+  👤 Adrian (@CosmoKotik)
+
+### AI Usage Records — labels: `research`, `reflection`
+
+- [x] **AI usage log** — Adrian's Entries #1–#5 (latest Dec 10) and Summer's Entries #1–#3 (latest Dec 10) in [`ai-usage-log.md`](research-notes/ai-usage-log.md)
+- [x] **Summer's prompts** — Prompts #1–#3 in [`prompt-log.md`](research-notes/prompt-log.md)
 
 ---
 
 ## 📝 Still To Do
 
-### 1. Open Items From Completed Work
+Everything required for submission now exists on `main`. What is left are fixes both AI models pointed out and the final submission. Items marked ⭐ affect the grade most.
 
-- [x] **Review open PR [#12](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/12)** ("Add research AI usage log entry for December 4, 2026") and decide whether to merge or close it.
-  Summer flagged the merge conflict and asked how to handle it in a PR comment (Dec 7, 2026). Adrian merged `main` into `setup/5-ai-usage-log` to resolve the conflict and merged the PR (Dec 8, 2026).
-  👤 Summer (@Taeichang), Adrian (@CosmoKotik) · Label: `research`
-- [ ] **Tick the task checkboxes in Issue [#7](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/7)** — the Issue is closed, but its task list still shows every item unchecked (checked December 10, 2026).
-  👤 Unassigned · Label: `research`
+### 1. Reflection Follow-Ups — label: `reflection`
 
-### 2. Research Review — label: `research`
+- [ ] **Have the other member read and approve `reflection.md`** — both parts were committed straight to `main` without a PR or review. A PR from a branch (or at least a comment from Summer) would show both members agreed with it.
+  👤 Unassigned
+- [ ] **Make the Model 2 name match** — `reflection.md` (A2, B1) calls it "GPT-6.2-sol", but `ai-model-2.md` calls it "GPT-6". Use the same name in both.
+  👤 Unassigned
+- [ ] *(Optional)* **Fix the typo in commit message "Completep Part A"** — cannot be changed without rewriting history on `main`, so leave it.
 
-Completed December 10, 2026 — Issue [#15](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/15)
+### 2. GitHub Collaboration — labels: `planning`, `peer-response`
 
-- [x] **Review, expand, and proofread `research-notes/research-notes.md`**
-  👤 Adrian (@CosmoKotik)
-- [x] **Resolve the original questions and document the findings in Section 9 of `research-notes.md`**
-  - [x] Attribute the reported spending figure and identify previously announced financing. 👤 Adrian (@CosmoKotik)
-  - [x] Check the six pillars against the three guiding principles in the launch release. 👤 Adrian (@CosmoKotik)
-  - [x] Verify ISED’s count of over 11,300 consultation participants. 👤 Adrian (@CosmoKotik)
-  - [x] Verify the consultation release and web page modification dates. 👤 Adrian (@CosmoKotik)
-  - [x] Check the 68% figure and question wording in the original Angus Reid Institute release. 👤 Adrian (@CosmoKotik)
-  - [x] Review and cite the expert commentary in *The Walrus*. 👤 Adrian (@CosmoKotik)
-- [x] **Add any new sources to `SOURCES.md` as they are used** 👤 Adrian (@CosmoKotik)
+- [ ] ⭐ **Reply to at least one other group's discussion question** — no evidence of this yet (both AI evaluations noted it). Add the link here when done.
+  👤 Unassigned
+- [ ] **Add formal PR reviews** — PRs [#22](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/22), [#24](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/24), [#25](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/25), and [#27](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/27) were merged with no "Approve" review; only [#23](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/23) has one (both AI models deducted for this). For any further change, open a PR and have the other member approve it before merging.
+  👤 Summer (@Taeichang), Adrian (@CosmoKotik)
+- [ ] **Open Issues for the late tasks** — slides, video, README, AI evaluation, and reflection have no Issue. Opening and closing them with links to the PRs above would record the work.
+  👤 Unassigned
+- [ ] **Tick the task checkboxes in Issue [#7](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/7)** — the Issue is closed, but all eight items are still unchecked (checked December 11, 2026).
+  👤 Unassigned
+- [ ] **Show the single-presenter approval in writing** — Discussion [#4](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/4) says Professor Wong allowed one narrator if contributions are documented. Both models took 2 points off because they couldn't verify it. Quote or link the approval in Discussion #4 or the README.
+  👤 Summer (@Taeichang)
 
 ### 3. AI Usage Records — labels: `research`, `reflection`
 
-These records are the examples we will use in `reflection.md` (B2 and B3).
-
-- [x] **Add entries to Summer's section of `research-notes/ai-usage-log.md`** — Entry #1 (Dec 7, 2026), PR [#14](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/14)
-  👤 Summer (@Taeichang)
-- [ ] **Add prompts to `research-notes/prompt-log.md`**
-  - [x] Summer's Prompts — Prompt #1 (Dec 7, 2026), PR [#14](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/14) 👤 Summer (@Taeichang)
-  - [ ] Adrian's Prompts — section is still empty. The prompts used so far appear only in Adrian's AI usage log entries (Entry #4 quotes the Task 2 prompt in full). 👤 Adrian (@CosmoKotik)
-- [ ] **Keep logging every AI interaction** through the script, slides, video, and evaluation — *ongoing until the AI evaluation is finished.*
-  So far: Adrian's Entries #1–#4 (latest Dec 10, 2026) and Summer's Entry #1 (Dec 7, 2026).
+- [ ] **Fill in "Adrian's Prompts" in `prompt-log.md`** — the section is still empty. The prompts appear only inside Adrian's AI usage log entries (Entry #4 quotes the Task 2 prompt in full) and in the two evaluation files.
+  👤 Adrian (@CosmoKotik)
+- [ ] **Log the AI work done after December 10** — no log entries yet for the two AI evaluations, the reflection help, or this status update.
   👤 Summer (@Taeichang), Adrian (@CosmoKotik)
 
-### 4. Script and Discussion Question — label: `script`
+### 4. Small Clean-Ups (optional) — label: `docs`
 
-Completed December 10, 2026 — Issue [#17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17)
+- [ ] **`media-assets/` is empty** (only `.gitkeep`) — either move the slide icons there or remove it from the README structure table. The reflection (A5) decided this is cosmetic and not worth changing.
+- [ ] *(Only if applicable)* **Code examples or AI tool demos** — not used; the suggested `/code-demos/` folder was not created.
 
-Summer (@Taeichang) owns both scripts and will read the full voiceover. Adrian (@CosmoKotik) prepared the drafts.
+### 5. Final Submission
 
-- [x] **Write medium- and fast-paced video scripts** — [medium](presentation-materials/voiceover-script-medium.md) and [fast](presentation-materials/voiceover-script-fast.md). 👤 Adrian (@CosmoKotik)
-- [x] **Check that both scripts fit 2:30–3:00** — approximately 2:41 at 145 words per minute and 2:44 at 175 words per minute, including an eight-second hold on the closing question. 👤 Adrian (@CosmoKotik)
-- [x] **Write one discussion question** — both scripts end with the same question about AI in hiring. 👤 Adrian (@CosmoKotik)
-- [x] **Post the draft question for feedback** — Discussion [#18](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/18). 👤 Adrian (@CosmoKotik)
-
-### 5. Slides, Visuals, and Demos — label: `slides`
-
-- [ ] **Create slides or visuals** (if used) and save them in `/presentation-materials/` 👤 Unassigned
-- [ ] **Save images and diagrams in `/media-assets/`** with a source credit for each image or statistic 👤 Unassigned
-- [ ] **End the slides with the discussion question** 👤 Unassigned
-- [ ] *(Only if applicable)* **Add code examples or AI tool demos** — the suggested `/code-demos/` folder does not exist yet. 👤 Unassigned
-
-### 6. Video — label: `video`
-
-- [ ] **Record the video** — **no AI-generated voices** 👤 Unassigned
-- [ ] **Edit the video to 2:30–3:00** 👤 Unassigned
-- [ ] **End the video with the discussion question** 👤 Unassigned
-- [ ] **Check team participation** — the rubric (A. Content & Presentation) looks at participation by all members. 👤 Unassigned
-- [ ] **Upload to YouTube as PUBLIC** (private or unlisted videos cannot be graded) 👤 Unassigned
-- [ ] **Test the link in a private/incognito browser window** 👤 Unassigned
-
-### 7. README — label: `docs`
-
-`README.md` currently contains only the project title.
-
-- [ ] Team member names and student numbers 👤 Unassigned
-- [ ] Topic summary 👤 Unassigned
-- [ ] Key findings 👤 Unassigned
-- [ ] Public YouTube video link 👤 Unassigned
-- [ ] Discussion question 👤 Unassigned
-- [ ] Links to the AI evaluation files (`/ai-evaluation/`) 👤 Unassigned
-- [ ] Sources (link to `SOURCES.md`) 👤 Unassigned
-
-### 8. AI Evaluation — label: `ai-evaluation`
-
-Do this **after** the video, README, and other deliverables are finished, because the AI grades the completed project.
-
-- [ ] **Write our own grading prompt** that includes the repository link, the video link, and the rubric 👤 Unassigned
-- [ ] **Model 1:** submit the project and save the **full prompt and full response** in `ai-evaluation/ai-model-1.md` 👤 Unassigned
-- [ ] **Model 2 (a different AI model):** save the **full prompt and full response** in `ai-evaluation/ai-model-2.md` 👤 Unassigned
-
-### 9. Reflection (`reflection.md`) — label: `reflection`
-
-The template is ready; every section is still empty.
-
-**Part A — AI Grading Reflection**
-- [ ] A1. AI Model 1 summary 👤 Unassigned
-- [ ] A2. AI Model 2 summary 👤 Unassigned
-- [ ] A3. Comparison of the two models 👤 Unassigned
-- [ ] A4. Do we agree with the AI's grade? 👤 Unassigned
-- [ ] A5. What would we do differently? 👤 Unassigned
-
-**Part B — AI Research Assistance Reflection**
-- [ ] B1. How we used AI during research 👤 Unassigned
-- [ ] B2. What worked well (with a specific example) 👤 Unassigned
-- [ ] B3. What did not work well (with a specific example — Adrian's Entry #1 in `ai-usage-log.md` is already marked as a B3 example) 👤 Unassigned
-- [ ] B4. Overall reflection 👤 Unassigned
-
-### 10. GitHub Collaboration — labels: `planning`, `peer-response`
-
-- [ ] **Open an Issue (with label and assignee) for each remaining task** 👤 Unassigned
-- [ ] **Keep using branches and Pull Requests** for every change, reviewed by the other member 👤 Unassigned
-- [ ] **Make sure every member has multiple meaningful commits** 👤 Unassigned
-- [ ] **Stay active in GitHub Discussions** (decisions made outside GitHub do not count as collaboration evidence) 👤 Unassigned
-- [ ] **Reply to at least one other group's discussion question** 👤 Unassigned
-
-### 11. Final Submission
-
-- [ ] **Final check:** video is public, README is complete, `/ai-evaluation/` has both models, `reflection.md` is in the root 👤 Unassigned
-- [ ] **Submit the GitHub repository URL to the course portal** before the deadline 👤 Unassigned
+- [ ] **Final check:**
+  - [x] Video is public — <https://youtu.be/ucVgg44kkjs>
+  - [x] README is complete
+  - [x] `/ai-evaluation/` has both models with full prompts and responses
+  - [x] `reflection.md` is in the root and filled in
+  - [ ] Peer response to another group posted
+  👤 Unassigned
+- [ ] ⭐ **Submit the GitHub repository URL to the course portal** before the deadline
+  👤 Unassigned
